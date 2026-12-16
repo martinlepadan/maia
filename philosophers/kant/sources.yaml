@@ -1,0 +1,77 @@
+# Sources de Kant. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: kant
+sources:
+- id: groundwork_barni_wikisource
+  work: Fondements de la métaphysique des mœurs
+  work_slug: groundwork
+  work_date: 1785
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Jules Barni
+    death_year: 1878
+    translation_year: 1848
+  author_death_year: 1804
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Fondements_de_la_métaphysique_des_mœurs_(trad._Barni)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: akademie
+  notes: 'Volume Ladrange 1848, relu et validé sur Wikisource. Pagination AK à extraire si elle figure
+    en marge, sinon null. D''autres traductions existent sur Wikisource (Delbos 1907, Lachelier 1904)
+    : n''en ingérer qu''une.'
+- id: practical_reason_barni_wikisource
+  work: Critique de la raison pratique
+  work_slug: practical_reason
+  work_date: 1788
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Jules Barni
+    death_year: 1878
+    translation_year: 1848
+  author_death_year: 1804
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Critique_de_la_raison_pratique_(trad._Barni)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: akademie
+  notes: Même volume que les Fondements (Ladrange 1848), validé.
+- id: right_to_lie_barni_wikisource
+  work: D'un prétendu droit de mentir par humanité
+  work_slug: right_to_lie
+  work_date: 1797
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Jules Barni
+    death_year: 1878
+    translation_year: 1855
+  author_death_year: 1804
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/D’un_prétendu_droit_de_mentir_par_humanité
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: akademie
+  notes: Réponse à Benjamin Constant, publiée par Barni en appendice de la Doctrine de la vertu (Durand,
+    1855), validée. Source directe de la question k001. Séparer les notes du traducteur des notes de l'auteur.

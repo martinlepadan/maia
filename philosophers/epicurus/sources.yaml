@@ -1,0 +1,55 @@
+# Sources de Épicure. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: epicurus
+sources:
+- id: menoeceus_hamelin_wikisource
+  work: Lettre à Ménécée
+  work_slug: letter_menoeceus
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Octave Hamelin
+    death_year: 1907
+    translation_year: 1910
+  author_death_year: -270
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Lettre_à_Ménécée_(traduction_O._Hamelin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: null
+  notes: 'Publiée après la mort d''Hamelin dans la Revue de métaphysique et de morale, 18, 1910, p. 397-440.
+    Volume marqué « à corriger » sur Wikisource. Une autre traduction (Chauffepié, dans Diogène Laërce)
+    existe : n''en garder qu''une.'
+- id: letters_maxims_zevort_wikisource
+  work: Lettres à Hérodote et à Pythoclès, Maximes capitales
+  work_slug: letters_maxims
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Charles Zévort
+    death_year: 1887
+    translation_year: 1847
+  author_death_year: -270
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Vies_et_doctrines_des_philosophes_de_l’Antiquité/Livre_X/Épicure
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: null
+  notes: Dans le livre X de Diogène Laërce. Ne garder que les textes d'Épicure (lettres à Hérodote et
+    à Pythoclès, Maximes capitales) ; exclure la Lettre à Ménécée (déjà prise chez Hamelin) et tout le
+    récit biographique de Diogène Laërce, qui n'est pas d'Épicure. Volume « terminé » (relu une fois).

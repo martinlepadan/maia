@@ -1,0 +1,147 @@
+# Sources de Nietzsche. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: nietzsche
+sources:
+- id: zarathustra_albert_wikisource
+  work: Ainsi parlait Zarathoustra
+  work_slug: zarathustra
+  work_date: 1883
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1903
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: 'Œuvres complètes, Mercure de France, vol. 9 (1903), volume « terminé ». Prose poétique en chapitres
+    : découper au paragraphe, pas à l''aphorisme. Exclure les notes de Henri Albert.'
+- id: beyond_good_evil_albert_wikisource
+  work: Par delà le bien et le mal
+  work_slug: beyond_good_evil
+  work_date: 1886
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1913
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Par_delà_le_bien_et_le_mal
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: Œuvres complètes, vol. 10, édition de 1913 (année de l'exemplaire numérisé, pas de la première
+    traduction), validé. Aphorismes numérotés, jamais découpés.
+- id: genealogy_albert_wikisource
+  work: La Généalogie de la morale
+  work_slug: genealogy
+  work_date: 1887
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1900
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/La_Généalogie_de_la_morale
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: Œuvres complètes, vol. 11 (3e édition, 1900), validé. Trois dissertations à sections numérotées.
+- id: gay_science_albert_wikisource
+  work: Le Gai Savoir
+  work_slug: gay_science
+  work_date: 1882
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1901
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Le_Gai_Savoir
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: Œuvres complètes, vol. 8 (1901), volume « terminé ». Aphorismes numérotés ; exclure l'appendice
+    en vers et les notes.
+- id: twilight_albert_wikisource
+  work: Le Crépuscule des Idoles
+  work_slug: twilight
+  work_date: 1889
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1908
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Le_Crépuscule_des_Idoles
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: 'Œuvres complètes, vol. 12 (1908), validé. Le même volume contient Le Cas Wagner et Nietzsche
+    contre Wagner : ne pas les mélanger.'
+- id: antichrist_albert_wikisource
+  work: L'Antéchrist
+  work_slug: antichrist
+  work_date: 1895
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Henri Albert
+    death_year: 1921
+    translation_year: 1908
+  author_death_year: 1900
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/L’Antéchrist_(trad._Henri_Albert)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: aphorism
+  notes: Écrit en 1888, publié en 1895. Même volume 12 (1908) que le Crépuscule, validé.

@@ -1,0 +1,48 @@
+# Sources de Simone Weil. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: simone_weil
+sources:
+- id: enracinement_wikisource
+  work: L'Enracinement
+  work_slug: enracinement
+  work_date: 1949
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator: null
+  author_death_year: 1943
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/L’Enracinement
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public en France depuis le 1er janvier 2014 (autrice morte en 1943, sans mention
+      « Mort pour la France », vérifié par Martin). Transcription Wikisource : les apports des contributeurs
+      sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: null
+  notes: Écrit à Londres en 1943, publié en 1949 (édition Camus, Gallimard). Volume « terminé » sur Wikisource.
+- id: connaissance_surnaturelle_wikisource
+  work: La Connaissance surnaturelle
+  work_slug: connaissance_surnaturelle
+  work_date: 1950
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator: null
+  author_death_year: 1943
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/La_Connaissance_surnaturelle
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public en France depuis le 1er janvier 2014 (autrice morte en 1943, sans mention
+      « Mort pour la France », vérifié par Martin). Transcription Wikisource : les apports des contributeurs
+      sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: null
+  notes: 'Cahiers de 1942-1943, publiés en 1950 (Gallimard), validé sur Wikisource. Fragments : passages
+    courts, à ne pas fusionner.'

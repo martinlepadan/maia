@@ -1,0 +1,34 @@
+{
+  "id": "example.sample_work.i.001",
+  "author": "example",
+  "work": "Œuvre d'exemple",
+  "work_slug": "sample_work",
+  "work_date": 1785,
+  "period": null,
+  "translator": "Traducteur Fictif",
+  "section_path": [
+    "Œuvre d'exemple",
+    "Première section"
+  ],
+  "canonical_ref": null,
+  "doc_type": "primary",
+  "target_author": null,
+  "language": "fr",
+  "text": "Ceci est une première phrase fictive. Voici une deuxième phrase fictive.",
+  "text_normalized": "ceci est une premiere phrase fictive. voici une deuxieme phrase fictive.",
+  "sentences": [
+    [
+      0,
+      37
+    ],
+    [
+      38,
+      72
+    ]
+  ],
+  "n_tokens": 18,
+  "parent_id": "example.sample_work.i",
+  "source_id": "sample_source",
+  "text_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "pipeline_version": "0.1.0"
+}

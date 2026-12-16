@@ -1,0 +1,114 @@
+{
+  "slug": "example",
+  "name": "Philosophe Fictif",
+  "dates": [
+    1700,
+    1780
+  ],
+  "periods": {
+    "early": [
+      1720,
+      1750
+    ],
+    "late": [
+      1750,
+      1780
+    ]
+  },
+  "card": {
+    "tagline": "Que puis-je savoir d'un exemple ?",
+    "summary": "Profil fictif servant aux tests.",
+    "strong_topics": [
+      "morale"
+    ],
+    "weak_topics": [
+      "technique"
+    ],
+    "key_concepts": [
+      "concept d'exemple"
+    ]
+  },
+  "concepts": [
+    {
+      "term": "concept 1",
+      "definition": "Définition fictive.",
+      "common_synonyms": [
+        "mot courant"
+      ],
+      "passages": [
+        "example.sample_work.i.001"
+      ]
+    },
+    {
+      "term": "concept 2",
+      "definition": "Définition fictive.",
+      "common_synonyms": [
+        "mot courant"
+      ],
+      "passages": [
+        "example.sample_work.i.001"
+      ]
+    },
+    {
+      "term": "concept 3",
+      "definition": "Définition fictive.",
+      "common_synonyms": [
+        "mot courant"
+      ],
+      "passages": [
+        "example.sample_work.i.001"
+      ]
+    }
+  ],
+  "theses": [
+    {
+      "id": "t1",
+      "statement": "Thèse fictive appuyée par le texte.",
+      "period": null,
+      "status": "text",
+      "passages": [
+        "example.sample_work.i.001"
+      ]
+    },
+    {
+      "id": "t2",
+      "statement": "Thèse fictive reconstruite.",
+      "period": "late",
+      "status": "reconstruction",
+      "passages": []
+    },
+    {
+      "id": "t3",
+      "statement": "Autre thèse fictive.",
+      "status": "reconstruction",
+      "passages": []
+    }
+  ],
+  "argumentative_moves": [
+    "distinction préalable des sens d'un terme"
+  ],
+  "known_objections": [
+    {
+      "id": "o1",
+      "author": "Objecteur Fictif",
+      "statement": "Objection fictive.",
+      "critique_passages": [],
+      "reply": "Réponse fictive.",
+      "reply_status": "reconstruction"
+    }
+  ],
+  "voice": {
+    "register": "définitions préalables, distinctions en paires"
+  },
+  "guardrails": {
+    "avoid": [
+      "Thèse que l'auteur fictif ne soutient pas."
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "date": null,
+    "notes": null
+  }
+}

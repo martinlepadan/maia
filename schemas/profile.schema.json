@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://philodebat.local/schemas/profile.schema.json",
+  "title": "Profile",
+  "description": "Profil doctrinal d'un philosophe. Source unique de la fiche, des prompts, de la réécriture des requêtes et des garde-fous. Contenu rédigé en français.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "name", "dates", "card", "concepts", "theses", "argumentative_moves", "known_objections", "voice", "guardrails", "review"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "name": {"type": "string"},
+    "dates": {
+      "type": "array",
+      "prefixItems": [{"type": "integer"}, {"type": "integer"}],
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "[naissance, mort]. Années négatives pour avant notre ère."
+    },
+    "periods": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [{"type": "integer"}, {"type": "integer"}],
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "description": "Périodes de la pensée, par clé (ex. precritical, critical)."
+    },
+    "card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tagline", "summary", "strong_topics", "weak_topics", "key_concepts"],
+      "properties": {
+        "tagline": {"type": "string", "maxLength": 160},
+        "summary": {"type": "string", "maxLength": 600, "description": "Présentation grand public en 2 ou 3 phrases."},
+        "strong_topics": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "weak_topics": {"type": "array", "items": {"type": "string"}},
+        "key_concepts": {"type": "array", "items": {"type": "string"}, "maxItems": 3}
+      }
+    },
+    "concepts": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["term", "definition", "common_synonyms", "passages"],
+        "properties": {
+          "term": {"type": "string"},
+          "definition": {"type": "string", "maxLength": 500, "description": "Définition accessible, en une ou deux phrases."},
+          "common_synonyms": {"type": "array", "items": {"type": "string"}, "description": "Mots courants qu'un lecteur emploierait, pour la réécriture des requêtes."},
+          "passages": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "theses": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "statement", "status", "passages"],
+        "properties": {
+          "id": {"type": "string"},
+          "statement": {"type": "string"},
+          "period": {"type": ["string", "null"]},
+          "status": {"type": "string", "enum": ["text", "reconstruction"]},
+          "passages": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "argumentative_moves": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Mouvements argumentatifs typiques de l'auteur."
+    },
+    "known_objections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "author", "statement", "reply", "reply_status"],
+        "properties": {
+          "id": {"type": "string"},
+          "author": {"type": "string", "description": "Nom de l'auteur de l'objection."},
+          "statement": {"type": "string"},
+          "critique_passages": {"type": "array", "items": {"type": "string"}},
+          "reply": {"type": "string"},
+          "reply_status": {"type": "string", "enum": ["text", "reconstruction"]}
+        }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["register"],
+      "properties": {
+        "register": {"type": "string", "description": "Indication de registre pour le prompt, pas un objectif d'entraînement."}
+      }
+    },
+    "guardrails": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["avoid"],
+      "properties": {
+        "avoid": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Thèses que l'auteur ne doit jamais défendre (contresens fréquents, positions d'autres écoles)."
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {"type": "string", "enum": ["draft", "reviewed"]},
+        "reviewer": {"type": ["string", "null"]},
+        "date": {"type": ["string", "null"], "format": "date"},
+        "notes": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

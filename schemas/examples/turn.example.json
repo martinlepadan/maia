@@ -1,0 +1,22 @@
+{
+  "speaker": "example",
+  "replies_to": null,
+  "relation": null,
+  "claims": [
+    {
+      "id": "example.c1",
+      "text": "Énoncé fictif appuyé directement par le passage cité.",
+      "status": "text",
+      "support": ["example.sample_work.i.001"],
+      "quote": {"passage_id": "example.sample_work.i.001", "sentences": [0, 1]}
+    },
+    {
+      "id": "example.c2",
+      "text": "Énoncé fictif hors du champ de l'auteur, présenté comme une extrapolation.",
+      "status": "extrapolation",
+      "support": [],
+      "quote": null
+    }
+  ],
+  "concepts_used": ["concept d'exemple"]
+}

@@ -1,0 +1,40 @@
+# Données générées ou protégées : jamais commitées
+corpus/
+index/
+private/
+
+# Configuration locale et secrets
+config.yaml
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Outils
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Entraînement (phase 5)
+training/outputs/
+training/checkpoints/
+wandb/
+mlruns/
+
+# Graphify
+graphify-out/
+
+# Éditeurs
+.vscode/
+.idea/
+.DS_Store
+
+docs/

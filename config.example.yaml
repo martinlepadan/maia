@@ -1,0 +1,73 @@
+# Copier en config.yaml (ignoré par Git). Les secrets passent par variables d'environnement.
+
+mode: api                       # api | local | ollama
+
+llm:
+  api:
+    base_url: https://api.example.com/v1     # tout point d'accès compatible OpenAI
+    api_key_env: PHILODEBAT_API_KEY
+    model: TODO                              # modèle de génération (professeur en phase 1)
+  local:
+    base_url: http://localhost:8000/v1       # vllm serve
+    api_key_env: null
+    model: TODO                              # modèle de base local, AWQ 4 bits
+    adapters: {}                             # phase 5 : {kant: kant-lora, moderator: moderator-lora}
+  ollama:
+    base_url: http://localhost:11434/v1
+    api_key_env: null
+    model: TODO
+  judge:                                     # phase 2 : autre famille de modèles que le générateur
+    base_url: https://api.example.com/v1
+    api_key_env: PHILODEBAT_JUDGE_API_KEY
+    model: TODO
+  request:
+    timeout_s: 120
+    max_retries_invalid_output: 1
+
+generation:
+  philosopher_turn: {temperature: 0.65, top_p: 0.9, max_tokens: 600}
+  query_rewrite: {temperature: 0.3, max_tokens: 150}
+  hyde: {temperature: 0.7, max_tokens: 250}
+  moderator_plan: {temperature: 0.2, max_tokens: 500}
+  moderator_bridge: {temperature: 0.4, max_tokens: 250}
+  moderator_synthesis: {temperature: 0.3, max_tokens: 700}
+
+retrieval:
+  embedding_model: BAAI/bge-m3      # à comparer : Qwen/Qwen3-Embedding-0.6B (expérience 1a)
+  reranker_model: BAAI/bge-reranker-v2-m3   # à comparer : Qwen/Qwen3-Reranker-0.6B
+  device: cuda                  # cuda | cpu
+  n_rewrites: 4
+  use_hyde: true
+  rrf_k: 60
+  n_candidates: 50
+  n_rerank_keep: 20
+  n_final: 10
+  mmr_lambda: 0.7
+  max_per_work: 3
+  expand_to_parent_below_tokens: 120
+  bm25: {k1: 1.2, b: 0.75, stemmer: french}
+
+verification:
+  nli_model: TODO               # cross-encodeur NLI multilingue (type mDeBERTa-v3 XNLI)
+  support_threshold: 0.5
+  guardrail_similarity_threshold: 0.8
+
+debate:                         # phase 3
+  max_philosopher_turns: 10
+  turns_per_breakpoint: 3
+  max_breakpoints: 3
+
+api:
+  host: 127.0.0.1
+  port: 8000
+
+paths:
+  philosophers: philosophers
+  private: private               # textes sous droits, ignoré par Git
+  corpus: corpus
+  index: index
+  eval: eval
+
+logging:
+  level: INFO
+  json_output: false

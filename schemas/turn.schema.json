@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://philodebat.local/schemas/turn.schema.json",
+  "title": "Turn",
+  "description": "Tour de parole d'un philosophe. Schéma de base : avant chaque appel, le client remplace les enum marqués x-dynamic par les identifiants autorisés pour cet appel.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["speaker", "replies_to", "relation", "claims", "concepts_used"],
+  "properties": {
+    "speaker": {"type": "string", "pattern": "^[a-z0-9_]+$", "description": "Slug du philosophe."},
+    "replies_to": {
+      "type": ["string", "null"],
+      "x-dynamic": "claim_ids",
+      "description": "Identifiant de l'affirmation à laquelle ce tour répond. null pour une ouverture ou en phase 1."
+    },
+    "relation": {
+      "type": ["string", "null"],
+      "enum": ["attacks", "supports", "refines", null],
+      "description": "Nature de la réponse. null si replies_to est null."
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {"$ref": "#/$defs/claim"}
+    },
+    "concepts_used": {
+      "type": "array",
+      "items": {"type": "string"},
+      "x-dynamic": "profile_concepts",
+      "description": "Termes du profil utilisés dans le tour, pour le glossaire."
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "status", "support", "quote"],
+      "properties": {
+        "id": {"type": "string", "description": "<speaker>.c<n>, attribué par le serveur s'il est absent ou invalide."},
+        "text": {"type": "string", "minLength": 1, "maxLength": 600, "description": "Énoncé de l'affirmation, rédigé par le modèle, sans citation littérale."},
+        "status": {"type": "string", "enum": ["text", "reconstruction", "extrapolation"]},
+        "support": {
+          "type": "array",
+          "items": {"type": "string", "x-dynamic": "passage_ids"},
+          "maxItems": 4,
+          "description": "Passages qui appuient l'énoncé. Non vide si status vaut text ou reconstruction."
+        },
+        "quote": {
+          "oneOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["passage_id", "sentences"],
+              "properties": {
+                "passage_id": {"type": "string", "x-dynamic": "passage_ids"},
+                "sentences": {
+                  "type": "array",
+                  "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer", "minimum": 0}],
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "description": "Plage inclusive [s_start, s_end] d'indices de phrases du passage. Bornes vérifiées après génération."
+                }
+              }
+            }
+          ],
+          "description": "Obligatoire si status vaut text, facultatif sinon. Le texte cité est résolu par le serveur."
+        }
+      }
+    }
+  }
+}

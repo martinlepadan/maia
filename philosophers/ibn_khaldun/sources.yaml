@@ -1,0 +1,31 @@
+# Sources de Ibn Khaldoun. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: ibn_khaldun
+sources:
+- id: prolegomena_slane_wikisource
+  work: Les Prolégomènes
+  work_slug: prolegomena
+  work_date: 1377
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: William Mac Guckin de Slane
+    death_year: 1878
+    translation_year: 1863
+  author_death_year: 1406
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Les_Prolégomènes
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: null
+  notes: 'Trois tomes (Imprimerie impériale, 1863-1868 ; translation_year = tome I). Sur Wikisource, la
+    page est à 25 % et les index sont marqués « à corriger » : OCR non relu, bruit attendu. Nombreuses
+    notes du traducteur à exclure (notes.parquet). Corpus très long : commencer par les chapitres sur
+    la solidarité de groupe (asabiyya) et la royauté.'

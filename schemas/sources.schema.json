@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://philodebat.local/schemas/sources.schema.json",
+  "title": "Sources",
+  "description": "Déclaration des sources d'un philosophe. Une source dont license.status vaut TODO n'est jamais ingérée.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "philosopher",
+    "sources"
+  ],
+  "properties": {
+    "philosopher": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "work",
+          "work_slug",
+          "work_date",
+          "doc_type",
+          "language",
+          "translator",
+          "provider",
+          "url",
+          "license",
+          "canonical_scheme"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "work": {
+            "type": "string"
+          },
+          "work_slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "work_date": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "doc_type": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "critique",
+              "context"
+            ]
+          },
+          "target_author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "period": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "pattern": "^[a-z]{2}$",
+            "description": "Code ISO 639-1 du texte ingéré (fr en général ; en, de... pour des auteurs sous droits sans traduction libre)."
+          },
+          "translator": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "death_year",
+              "translation_year"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "death_year": {
+                "type": [
+                  "integer",
+                  "string"
+                ],
+                "description": "Entier, ou TODO si non vérifié."
+              },
+              "translation_year": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              }
+            }
+          },
+          "author_death_year": {
+            "type": [
+              "integer",
+              "string",
+              "null"
+            ],
+            "description": "Entier, TODO si non vérifié, null si l'auteur est vivant."
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "wikisource",
+              "gallica",
+              "gutenberg",
+              "epub",
+              "local_file",
+              "other"
+            ]
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Page de l'œuvre (sommaire) pour une source en ligne ; null pour un fichier local."
+          },
+          "license": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "reuse_terms",
+              "verified_on"
+            ],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "public_domain",
+                  "private_copyrighted",
+                  "TODO"
+                ],
+                "description": "public_domain : auteur et traducteur morts depuis plus de 70 ans, vérifié. private_copyrighted : texte sous droits acquis légalement, stocké dans private/, jamais redistribué. TODO : non vérifié, non ingéré."
+              },
+              "reuse_terms": {
+                "type": "string"
+              },
+              "verified_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Date ISO de la vérification."
+              }
+            }
+          },
+          "canonical_scheme": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Système de référence canonique : stephanus, bekker, akademie, paragraph, aphorism, proposition, ou null."
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Chemin relatif sous private/<slug>/ pour les providers epub et local_file ; null sinon."
+          }
+        }
+      }
+    }
+  }
+}

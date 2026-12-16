@@ -1,0 +1,74 @@
+# Modèle de profil doctrinal. Copier dans philosophers/<slug>/profile.draft.yaml.
+# Validé contre schemas/profile.schema.json. Contenu en français.
+# Chaque concept, thèse et objection doit être ancré dans des identifiants de passages réels.
+# Le code ne modifie jamais profile.yaml : il écrit profile.draft.yaml, relu ensuite à la main.
+
+slug: TODO_slug
+name: TODO Nom complet
+dates: [0, 0]              # [naissance, mort], années négatives avant notre ère
+
+periods:                   # facultatif : périodes de la pensée
+  early: [0, 0]
+  late: [0, 0]
+
+card:                      # projection affichée à l'utilisateur
+  tagline: "TODO une phrase d'accroche, idéalement une question ou une formule de l'auteur paraphrasée"
+  summary: "TODO présentation grand public en 2 ou 3 phrases."
+  strong_topics: [TODO thème fort 1, TODO thème fort 2]
+  weak_topics: [TODO thème sur lequel l'auteur a peu ou rien écrit]
+  key_concepts: [TODO concept 1, TODO concept 2, TODO concept 3]
+
+concepts:                  # au moins 3
+  - term: TODO concept 1
+    definition: "TODO définition accessible en une ou deux phrases."
+    common_synonyms: [TODO mot courant qu'emploierait un lecteur]
+    passages: [TODO_author.work.section.001]
+  - term: TODO concept 2
+    definition: "TODO"
+    common_synonyms: []
+    passages: []
+  - term: TODO concept 3
+    definition: "TODO"
+    common_synonyms: []
+    passages: []
+
+theses:                    # au moins 3 ; status text exige des passages qui le soutiennent
+  - id: t1
+    statement: "TODO thèse centrale énoncée en une phrase."
+    period: null
+    status: text
+    passages: [TODO_author.work.section.001]
+  - id: t2
+    statement: "TODO"
+    period: null
+    status: reconstruction
+    passages: []
+  - id: t3
+    statement: "TODO"
+    period: null
+    status: reconstruction
+    passages: []
+
+argumentative_moves:       # façons typiques d'argumenter
+  - "TODO ex. distinction préalable des sens d'un terme"
+
+known_objections:
+  - id: o1
+    author: TODO auteur de l'objection
+    statement: "TODO objection historique, paraphrasée."
+    critique_passages: []
+    reply: "TODO réponse de l'auteur, ou reconstruction de sa réponse."
+    reply_status: reconstruction
+
+voice:
+  register: "TODO indication de registre pour le prompt (ex. définitions préalables, distinctions en paires)"
+
+guardrails:
+  avoid:                   # contresens à ne jamais lui faire défendre
+    - "TODO"
+
+review:
+  status: draft
+  reviewer: null
+  date: null
+  notes: null

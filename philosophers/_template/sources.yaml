@@ -1,0 +1,31 @@
+# Modèle de déclaration des sources. Copier dans philosophers/<slug>/sources.yaml.
+# Validé contre schemas/sources.schema.json.
+# Règle : une source n'est ingérée que si license.status vaut public_domain
+# (auteur ET traducteur morts depuis plus de 70 ans, vérifié) ou private_copyrighted
+# (texte sous droits acquis légalement, fichier dans private/<slug>/, jamais commité).
+# Toute information non vérifiée reste TODO, et la source est ignorée par l'ingestion.
+
+philosopher: TODO_slug
+sources:
+  - id: TODO_source_id                 # ex. groundwork_barni_wikisource
+    work: "TODO titre français de l'œuvre"
+    work_slug: TODO_work_slug          # ex. groundwork ; utilisé dans les identifiants de passages
+    work_date: 0                       # année de première publication de l'original
+    doc_type: primary                  # primary | critique | context
+    target_author: null                # slug du philosophe visé si doc_type = critique
+    period: null                       # clé de période du profil, si pertinente
+    language: fr                       # ISO 639-1 du texte ingéré
+    translator:                        # null si texte original français
+      name: TODO
+      death_year: TODO
+      translation_year: TODO
+    author_death_year: TODO
+    provider: wikisource               # wikisource | gallica | gutenberg | epub | local_file | other
+    url: TODO                          # page de l'œuvre (sommaire) ; null si fichier local
+    path: null                         # chemin sous private/<slug>/ pour epub et local_file
+    license:
+      status: TODO                     # public_domain | private_copyrighted | TODO
+      reuse_terms: TODO                # ex. licence Wikisource, conditions Gallica
+      verified_on: null                # date ISO de la vérification
+    canonical_scheme: null             # stephanus | bekker | akademie | paragraph | aphorism | proposition | null
+    notes: null

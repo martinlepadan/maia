@@ -1,0 +1,53 @@
+{
+  "philosopher": "example",
+  "sources": [
+    {
+      "id": "sample_source",
+      "work": "Œuvre d'exemple",
+      "work_slug": "sample_work",
+      "work_date": 1785,
+      "doc_type": "primary",
+      "target_author": null,
+      "period": null,
+      "language": "fr",
+      "translator": {
+        "name": "Traducteur Fictif",
+        "death_year": 1878,
+        "translation_year": 1848
+      },
+      "author_death_year": 1780,
+      "provider": "wikisource",
+      "url": "https://fr.wikisource.org/wiki/Exemple",
+      "path": null,
+      "license": {
+        "status": "public_domain",
+        "reuse_terms": "Licence fictive",
+        "verified_on": "2026-11-13"
+      },
+      "canonical_scheme": null,
+      "notes": null
+    },
+    {
+      "id": "sample_private",
+      "work": "Essai contemporain fictif",
+      "work_slug": "sample_essay",
+      "work_date": 2010,
+      "doc_type": "primary",
+      "target_author": null,
+      "period": null,
+      "language": "en",
+      "translator": null,
+      "author_death_year": null,
+      "provider": "epub",
+      "url": null,
+      "path": "sample_essay.epub",
+      "license": {
+        "status": "private_copyrighted",
+        "reuse_terms": "Exemplaire personnel, usage privé",
+        "verified_on": "2026-11-13"
+      },
+      "canonical_scheme": null,
+      "notes": null
+    }
+  ]
+}

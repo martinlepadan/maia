@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://philodebat.local/schemas/passage.schema.json",
+  "title": "Passage",
+  "description": "Unité du corpus : un paragraphe structurel adressable, avec ses phrases pour la citation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "author",
+    "work",
+    "work_slug",
+    "work_date",
+    "translator",
+    "section_path",
+    "canonical_ref",
+    "doc_type",
+    "target_author",
+    "language",
+    "text",
+    "text_normalized",
+    "sentences",
+    "n_tokens",
+    "parent_id",
+    "source_id",
+    "text_hash",
+    "pipeline_version"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)+$",
+      "description": "<author>.<work>.<section_path>.<nnn>, stable entre réingestions."
+    },
+    "author": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Slug du philosophe."
+    },
+    "work": {
+      "type": "string",
+      "description": "Titre affiché de l'œuvre, en français."
+    },
+    "work_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "work_date": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Année de première publication."
+    },
+    "period": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Clé de période définie dans le profil (ex. critical)."
+    },
+    "translator": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "null si texte original français."
+    },
+    "section_path": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Titres du chemin dans l'arbre, de l'œuvre au paragraphe."
+    },
+    "canonical_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Référence canonique (ex. AK IV, 421 ; Rép. 514a). null si non alignée."
+    },
+    "doc_type": {
+      "type": "string",
+      "enum": [
+        "primary",
+        "critique",
+        "context"
+      ]
+    },
+    "target_author": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Slug du philosophe visé si doc_type = critique."
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$",
+      "description": "Langue du texte affiché (ISO 639-1)."
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Texte affiché, original nettoyé."
+    },
+    "text_normalized": {
+      "type": "string",
+      "description": "Texte normalisé pour l'index lexical uniquement."
+    },
+    "sentences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "integer",
+            "minimum": 1
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "description": "Intervalles [début, fin) en caractères de chaque phrase dans text."
+    },
+    "n_tokens": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "parent_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Identifiant du nœud parent dans tree.json."
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Clé de la source dans sources.yaml."
+    },
+    "text_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 de text."
+    },
+    "pipeline_version": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Sources de Confucius. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: confucius
+sources:
+- id: analects_couvreur_wikisource
+  work: Entretiens de Confucius
+  work_slug: analects
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Séraphin Couvreur
+    death_year: 1919
+    translation_year: 1895
+  author_death_year: -479
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Les_Quatre_livres/Entretiens_de_Confucius
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: book_chapter
+  notes: 'Compilés par les disciples (Ve-IVe s. av. J.-C.), d''où work_date null. Volume Les Quatre Livres
+    (Ho Kien Fou, 1895) : sur Wikisource, l''index est marqué « à corriger » (OCR non relu), prévoir un
+    nettoyage robuste et vérifier les contrôles qualité. L''édition imprimée est trilingue (chinois, latin,
+    français), mais la page Wikisource ne contient que le français (vérifié le 2026-11-23). Vingt livres
+    (sous-pages 01 à 20) et une introduction de Couvreur à exclure. Sentences courtes, à ne jamais découper.
+    Couvreur, missionnaire jésuite, porte sa propre lecture : à signaler sur la fiche.'

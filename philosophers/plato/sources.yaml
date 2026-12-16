@@ -1,0 +1,195 @@
+# Sources de Platon. Validé contre schemas/sources.schema.json.
+# Vérifié le 2026-11-23 (Wikisource, Wikidata). Une source en TODO n'est pas ingérée.
+
+philosopher: plato
+sources:
+- id: apology_cousin_wikisource
+  work: Apologie de Socrate
+  work_slug: apology
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1846
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Apologie_de_Socrate_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: 'Ne prendre que la sous-page /Dialogue : l''« Argument philosophique » est de Cousin, pas de
+    Platon. Volumes I et II (réédition Rey et Gravier, 1846). Paroles de Socrate : question du locuteur
+    à trancher en phase 1b.'
+- id: crito_cousin_wikisource
+  work: Criton
+  work_slug: crito
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1846
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Criton_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: 'Sous-page /Dialogue seulement. Dialogue : chaque réplique a un locuteur.'
+- id: phaedo_cousin_wikisource
+  work: Phédon
+  work_slug: phaedo
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1846
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Phédon_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: Sous-page /Dialogue seulement. Source principale sur l'âme et la mort (question m006).
+- id: gorgias_cousin_wikisource
+  work: Gorgias
+  work_slug: gorgias
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1826
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Gorgias_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: 'Sous-page /Dialogue seulement. Volume III et IV (1826-1827) marqué « à corriger ». Calliclès
+    y défend des thèses que Platon combat : attribution des paroles essentielle.'
+- id: symposium_cousin_wikisource
+  work: Le Banquet
+  work_slug: symposium
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: TODO
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Le_Banquet_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: 'Volume V et VI : l''index Wikisource indique 1823, ce qui paraît incohérent avec l''ordre de
+    parution des tomes ; année à vérifier. Volume « à corriger ». Discours successifs de plusieurs personnages
+    (Aristophane, Diotime rapportée par Socrate) : attribution essentielle.'
+- id: meno_cousin_wikisource
+  work: Ménon
+  work_slug: meno
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: TODO
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Ménon_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: Même volume V et VI que le Banquet, année à vérifier, volume « à corriger ».
+- id: protagoras_cousin_wikisource
+  work: Protagoras
+  work_slug: protagoras
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1826
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/Protagoras_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: Sous-page /Dialogue seulement. Volume III et IV « à corriger », page à 75 %.
+- id: republic_cousin_wikisource
+  work: La République
+  work_slug: republic
+  work_date: null
+  doc_type: primary
+  target_author: null
+  period: null
+  language: fr
+  translator:
+    name: Victor Cousin
+    death_year: 1867
+    translation_year: 1833
+  author_death_year: -348
+  provider: wikisource
+  url: https://fr.wikisource.org/wiki/La_République_(trad._Cousin)
+  path: null
+  license:
+    status: public_domain
+    reuse_terms: 'Domaine public (auteur et traducteur morts depuis plus de 70 ans). Transcription Wikisource
+      : les apports des contributeurs sont sous CC BY-SA 4.0, mentionner Wikisource et le lien de la page.'
+    verified_on: '2026-11-23'
+  canonical_scheme: stephanus
+  notes: Dix livres (sous-pages Livre premier à Livre dixième), volumes IX et X (Rey et Gravier, 1833)
+    validés. Exclure les sous-pages de notes. Thrasymaque (livre I) défend une thèse que Platon réfute.
