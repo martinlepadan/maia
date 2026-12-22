@@ -8,14 +8,14 @@ llm:
     api_key_env: PHILODEBAT_API_KEY
     model: TODO                              # modèle de génération (professeur en phase 1)
   local:
-    base_url: http://localhost:8000/v1       # vllm serve
+    base_url: http://localhost:8000/v1       # llama-server --port 8000 (docs/TRAINING.md)
     api_key_env: null
-    model: TODO                              # modèle de base local, AWQ 4 bits
-    adapters: {}                             # phase 5 : {kant: kant-lora, moderator: moderator-lora}
+    model: unsloth/Qwen3.5-9B-GGUF:Q4_K_M    # 5,3 Gio + cache 32 Kio/token (scripts/decision_llm.py)
+    adapters: {}                             # phase 5 : {kant: kant.gguf, moderator: moderator.gguf}
   ollama:
     base_url: http://localhost:11434/v1
     api_key_env: null
-    model: TODO
+    model: qwen3.5:9b                        # qwen3.5:4b sur une machine sans GPU
   judge:                                     # phase 2 : autre famille de modèles que le générateur
     base_url: https://api.example.com/v1
     api_key_env: PHILODEBAT_JUDGE_API_KEY
