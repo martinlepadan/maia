@@ -6,8 +6,6 @@ import pytest
 
 clean = pytest.importorskip("philodebat.ingestion.clean")
 
-pytestmark = pytest.mark.todo
-
 FIXTURE = Path(__file__).parent / "fixtures" / "wikisource" / "page_fictive.html"
 
 
@@ -36,6 +34,7 @@ class TestCleanText:
         assert clean.clean_text(once) == once
 
 
+@pytest.mark.todo
 class TestHtmlToBlocks:
     """Extraction des blocs et des notes d'une page HTML."""
 

@@ -1,4 +1,4 @@
-"""Encodage dense et sparse des passages. Voir docs/RAG.md et le cours 3."""
+"""Encodage dense et sparse des passages."""
 
 import numpy as np
 import pytest
@@ -13,8 +13,6 @@ from philodebat.retrieval.embed import (
     sparse_dot,
     to_sparse_vector,
 )
-
-pytestmark = pytest.mark.todo
 
 
 class FakeEncoder:
