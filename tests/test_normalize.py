@@ -4,8 +4,6 @@ import pytest
 
 normalize = pytest.importorskip("philodebat.ingestion.normalize")
 
-pytestmark = pytest.mark.todo
-
 
 class TestNormalizeForIndex:
     """Texte normalisé pour BM25."""
